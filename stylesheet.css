@@ -1,0 +1,182 @@
+.lo {
+    width: 100%;
+    background-color: #2C3E50;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    border-bottom: 1px solid #ddd;
+    max-width: 1152px;
+    width: 100%;
+    height: 64px;
+    color: white;
+    margin: auto;
+}
+.post-author {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.post-author > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    line-height: 1.2;
+
+}
+.time {
+    font-size: 13px;
+    margin: 0;
+    font-size: 12px;
+}
+.profil {
+    border-radius: 100%;
+    height: 45px;
+    width: 45px;
+}
+.fields {
+    width: 500px;
+    height: 281px;
+}
+.post {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    border-radius: 10px;
+    border-color: #dbdbdb;
+    border-style: solid;
+    padding: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+.fields {
+    padding: 0;
+    margin: 0;
+}
+.post-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    height: auto;
+    color: #bdbdbd;
+    border-top: 1px solid #dbdbdd;
+    padding: 10px 10px;
+    margin: 10px -10px 0;
+}
+.post-stats span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.post-stats img {
+    width: 18px;
+    height: 18px;
+}
+.post-author, .post-text, .post-stats {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.post-text {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    border-color: #dbdbdb;
+    border-style: solid;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+.post-image {
+    max-width: 500px;
+    width: 100%;
+    height: 594px;
+    background-color: white;
+    border-radius: 10px;
+    border-color: #dbdbdb;
+    border-style: solid;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+.short-post {
+    max-width: 310px;
+    width: 100%;
+    height: 183px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    border-color: #dbdbdb;
+    border-style: solid;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+nav > a {
+    color: rgb(218, 218, 218);
+    margin: 15px;
+}
+.actif {
+    color: white;
+}
+body {
+    background-color: #f1f1f1;
+    margin: 0;
+}
+main {
+    display: grid;
+    grid-template-columns: 190px 1fr 310px;
+    gap: 20px;
+    max-width: 1152px;
+    margin: 20px auto;
+    padding: 1rem;
+}
+ul {
+    list-style: none;
+}
+.left .active {
+    background-color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    border: #dbdbdb
+}
+.left ul li a {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px;
+}
+.suggestions > h2 {
+    border-bottom: solid #000000;
+    padding: 10px 15px;
+}
+.suggestion {
+    display: flex;
+    gap: 4px;
+    align-items: flex-start;
+}
+.suggestions {
+    padding: 0;
+    overflow: hidden;
+}
+.suggestion div h3, 
+.suggestion div p, 
+.suggestion div a {
+    margin: 0;
+}
+.suggestion a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 15px;
+}
+.rectangle {
+    width: 73px;
+    height: 73px;
+    background-color: #c4c4c4;
+    flex-shrink: 0;
+}
