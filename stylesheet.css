@@ -199,7 +199,7 @@ ul {
 p {
   font-size: 14px;
 }
-.header-container h2 {
+.header-container h1 {
   font-size: 18px;
 }
 a:hover {
@@ -213,20 +213,42 @@ a:focus-visible {
   main {
     grid-template-columns: 190px 1fr;
   }
-  .right {
-    display: none;
+  .post, .post-text, .post-image {
+    max-width: 100%;
+  }
+  nav > a {
+    margin: 8px;
+}
+.right{
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.short-post .suggestions {
+    max-width: 100%;
+    width: 100%;
   }
 }
+
 @media (max-width: 640px) {
   main {
     grid-template-columns: 1fr;
+    padding: 10px;
+    margin: 10px auto;
   }
   .left {
     display: none;
   }
-}
-.post,
-.post-text,
-.post-image {
-  max-width: 100%;
-}
+  .header-container {
+    justify-content: center;
+  }
+  .header-container nav {
+    display: none;
+  }
+  .post, .post-text, .post-image {
+    max-width: 100%;
+  }
+  .right {
+    grid-template-columns: 1fr;
+  }
